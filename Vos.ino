@@ -4,7 +4,6 @@
 
 const char *sid = "vos-1";
 const char *password = "";
-
 const char *nextpassword = "";
 
 WiFiServer server(80);
