@@ -41,7 +41,11 @@ void loop() {
                 client.print("<meta name=\"viewport\" content=\"width=devide-width,initial-scale=1.0\">");
               client.print("<head>");
               client.print("<body>");
-                client.print("<h1 style=\"width:0.5vw\">" + nextPassword + "</h1>");
+                char buf[100];
+                strcpy(buf, "<h1 style=\"width:0.5vw\">");
+                strcat(buf, nextpassword);
+                strcat(buf, "</h1>");
+                client.print(buf);
               client.print("</body>");
             client.print("</html>");
             client.println();
